@@ -10,12 +10,12 @@ My process: I have an app/website idea > I create a "light" PRD with my agent (a
 🃏 **[Cards on Chain](https://cardsonchain.com)** — Crypto card comparison site.  
 Next.js, Supabase, MDX. I write Wirecutter-style reviews based on cards I actually use daily in France.
 
-⛓️ **[Talwex](https://www.talwex.com)** — Bond marketplace on blockchain, for institutional investors.  
+⛓️ **Bond marketplace** on blockchain, for institutional investors.  
 I built the full platform solo: smart contracts, React frontend, Node.js backend, admin back-office.
 
 🎨 **[Mint My Mood](https://www.mintmymood.com/)** — SVG NFTs that capture your mood onchain, forever.
 
-🖼️ **[Portrait Viewer](https://github.com/remivalade/portrait-viewer)** · **[Contact Widget](https://github.com/remivalade/contact-me-widget)** — Small tools, built for fun.
+🖼️ **[Contact Widget](https://github.com/remivalade/contact-me-widget)** — Small tools, built for fun.
 
 ## My stack
 
